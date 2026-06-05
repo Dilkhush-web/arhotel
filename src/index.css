@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal: #1e293b;
+  --color-gold: #d98a6c;
+  --color-cream: #fcfbfa;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap');
+
+:root {
+  background-color: #fcfbfa !important;
+  color: #1e293b;
+  font-family: 'Montserrat', sans-serif;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: 'Cormorant Garamond', serif !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: #fcfbfa;
+}
